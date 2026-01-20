@@ -1,7 +1,7 @@
 export const PROFILE_DATA = {
   discord: {
     id: "394912002843344898",
-    username: "Lord",
+    username: "1c.2",
     global_name: "Lord",
     avatar: "/pfp.jpg",
     banner: "/banner.gif",
